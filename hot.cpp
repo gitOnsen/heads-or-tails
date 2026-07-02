@@ -1,10 +1,17 @@
 #include <iostream>
 #include <cstdlib>
 #include <ctime>
+#include <string>
 using namespace std;
 
 int main() {
     srand((unsigned int)time(nullptr));
+
+    string name;
+    cout << "Who are you?" << endl;
+    cout << "> ";
+    getline(cin, name);
+    cout << "Hello, " << name << "!" << endl;
 
     cout << "Tossing a coin..." << endl;
 
