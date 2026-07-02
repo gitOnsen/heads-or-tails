@@ -18,5 +18,11 @@ int main() {
 
     cout << "Heads: " << heads << ", Tails: " << tails << endl;
 
+    if (heads > tails) {
+        cout << "You won!" << endl;
+    } else {
+        cout << "You lost!" << endl;
+    }
+
     return 0;
 }
